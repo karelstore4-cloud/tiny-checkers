@@ -34,3 +34,8 @@ make.fun environment protocol: set `MAKEFUN_ENV_URL` and run
 - `.makefun/owner.json` — payout wallet attribution for the entry.
 
 MIT licensed, (c) 2026 Ogiyy Shop.
+
+## On make.fun
+
+[![Live rank on make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201/karelstore4-cloud/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![Live reward on make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201/karelstore4-cloud/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
